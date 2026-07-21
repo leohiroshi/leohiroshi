@@ -7,7 +7,7 @@
 
 ## 🚀 About Me
 
-I'm a Software Engineer in Spain, passionate about solving problems with technology and creating different solutions.
+I'm a Software Engineer, passionate about solving problems with technology and creating different solutions.
 
 ## 🛠️ Tech Stack
 
